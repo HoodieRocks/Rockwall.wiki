@@ -6,4 +6,5 @@
 
 ## Navigation
 
-[`Server Use`](https://github.com/1ndiigo/Rockwall/wiki/Features)
+[`Parties`](https://github.com/1ndiigo/Rockwall/wiki/Parties) - Advanced party system
+[`Global Chat`](https://github.com/1ndiigo/Rockwall/wiki/Global_Chat) - Chat system
