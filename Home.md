@@ -7,7 +7,7 @@
 ## Navigation
 
 `Sever Use`
-* `Features`
+* [`Features`](https://github.com/1ndiigo/Rockwall/wiki/Features)
 * `Commands`
 *  `Permissions`
 
