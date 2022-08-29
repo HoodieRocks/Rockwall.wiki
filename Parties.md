@@ -1,7 +1,4 @@
-Below is a list and demonstration of all of Rockwall's features
-
-# Parties
-> Parties act similarly to a group chat, where people can chat and invite others.
+Parties act similarly to a group chat, where people can chat and invite others.
 
 ## Commands
 
