@@ -8,5 +8,5 @@
 * [`Parties`](https://github.com/1ndiigo/Rockwall/wiki/Parties) - Advanced party system
 * [`Global Chat`](https://github.com/1ndiigo/Rockwall/wiki/Global-Chat) - Global chat related pages
     * [`Rooms`](https://github.com/1ndiigo/Rockwall/wiki/Chat-Rooms) - Chat rooms
-    * [`Features`](https://github.com/1ndiigo/Rockwall/wiki/Chat-Rooms) - Chat "features", these are mentions and emojis
+    * [`Features`](https://github.com/1ndiigo/Rockwall/wiki/Global-Chat#Features) - Chat "features", these are mentions and emojis
 * [`Formats`](https://github.com/1ndiigo/Rockwall/wiki/Formats) - The format block, used commonly in Rockwall
